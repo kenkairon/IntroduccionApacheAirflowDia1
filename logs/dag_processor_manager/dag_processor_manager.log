@@ -1,0 +1,13 @@
+[2026-01-21T22:14:43.322+0000] {manager.py:469} INFO - Processing files using up to 1 processes at a time 
+[2026-01-21T22:14:43.323+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-01-21T22:14:43.323+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-01-21T22:14:43.324+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-01-21T22:14:43.341+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-01-21T22:14:43.846+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                           PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+----------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/mi_primer_dag.py                           1           0  0.41s           2026-01-21T22:14:43
+================================================================================

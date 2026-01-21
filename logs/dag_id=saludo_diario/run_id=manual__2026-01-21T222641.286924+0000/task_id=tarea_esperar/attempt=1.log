@@ -1,0 +1,17 @@
+[2026-01-21T22:26:59.679+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: saludo_diario.tarea_esperar manual__2026-01-21T22:26:41.286924+00:00 [queued]>
+[2026-01-21T22:26:59.686+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: saludo_diario.tarea_esperar manual__2026-01-21T22:26:41.286924+00:00 [queued]>
+[2026-01-21T22:26:59.687+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-01-21T22:26:59.727+0000] {taskinstance.py:2191} INFO - Executing <Task(BashOperator): tarea_esperar> on 2026-01-21 22:26:41.286924+00:00
+[2026-01-21T22:26:59.733+0000] {standard_task_runner.py:60} INFO - Started process 240 to run task
+[2026-01-21T22:26:59.737+0000] {standard_task_runner.py:87} INFO - Running: ['airflow', 'tasks', 'run', 'saludo_diario', 'tarea_esperar', 'manual__2026-01-21T22:26:41.286924+00:00', '--job-id', '8', '--raw', '--subdir', 'DAGS_FOLDER/mi_primer_dag.py', '--cfg-path', '/tmp/tmp03k7yeur']
+[2026-01-21T22:26:59.745+0000] {standard_task_runner.py:88} INFO - Job 8: Subtask tarea_esperar
+[2026-01-21T22:26:59.811+0000] {task_command.py:423} INFO - Running <TaskInstance: saludo_diario.tarea_esperar manual__2026-01-21T22:26:41.286924+00:00 [running]> on host efe77f698b3f
+[2026-01-21T22:26:59.908+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='saludo_diario' AIRFLOW_CTX_TASK_ID='tarea_esperar' AIRFLOW_CTX_EXECUTION_DATE='2026-01-21T22:26:41.286924+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-01-21T22:26:41.286924+00:00'
+[2026-01-21T22:26:59.914+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-01-21T22:26:59.921+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'sleep 5 && echo "Procesamiento completado"']
+[2026-01-21T22:26:59.933+0000] {subprocess.py:86} INFO - Output:
+[2026-01-21T22:27:04.935+0000] {subprocess.py:93} INFO - Procesamiento completado
+[2026-01-21T22:27:04.937+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-01-21T22:27:04.980+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=saludo_diario, task_id=tarea_esperar, execution_date=20260121T222641, start_date=20260121T222659, end_date=20260121T222704
+[2026-01-21T22:27:05.062+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-01-21T22:27:05.077+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check
